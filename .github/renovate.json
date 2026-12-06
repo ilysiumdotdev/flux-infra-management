@@ -1,0 +1,9 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-inherited-schema.json",
+  "flux": {
+    "managerFilePatterns": [
+      "/(?:^|/)helmrelease\\.ya?ml$/",
+      "/(?:^|/)helmrepository\\.ya?ml$/"
+    ]
+  }
+}

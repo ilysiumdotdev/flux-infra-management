@@ -1,12 +1,3 @@
-apiVersion: source.toolkit.fluxcd.io/v1
-kind: HelmRepository
-metadata:
-  name: elastic
-  namespace: elastic-system
-spec:
-  interval: 5m
-  url: https://helm.elastic.co
----
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
@@ -26,6 +17,4 @@ spec:
       interval: 12h
   releaseName: elastic-operator
   # https://github.com/elastic/cloud-on-k8s/blob/main/deploy/eck-operator/values.yaml
-  values:
-    podLabels:
-      blackquartz.io/app: "eck-operator"
+  values: {}
